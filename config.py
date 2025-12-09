@@ -1,2 +1,7 @@
-MONGO_URI = "mongodb+srv://magaandrey195_db_user:etafen25@andriimag.18ez2be.mongodb.net/?appName=andriimag"
-DB_NAME = "quotes_db"
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+MONGO_URI = os.getenv("MONGO_URI")
+DB_NAME = os.getenv("DB_NAME")
